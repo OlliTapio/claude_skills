@@ -1,11 +1,13 @@
 ---
 name: pr-review
-description: Review GitHub PRs with a fresh Claude context and produce severity-ranked findings, auto-fixing P0/P1 and having the reviewing agents confirm each fix. Use when user asks to review a PR, wants code review feedback, or needs a second opinion on PR changes. Checks for duplicate code, bugs, unclear code, DRY/SOLID violations, over-engineering, tool/library reuse opportunities, missing tests, and assumptions no test can falsify.
+description: Review a GitHub PR with independent agents, rank findings by severity, and fix and confirm the serious ones on the user's own PRs. Use when asked to review a PR, give code review feedback, or get a second opinion on PR changes.
 ---
 
 # PR Review
 
 Prioritize real defects over style noise. Favor precision over volume — only flag likely defects or meaningful risks.
+
+If a `gh pr` command fails with `GraphQL is not available` (cloud sessions), use the REST equivalents in `../pr/references/gh-rest.md` (relative to this skill's base directory). Tell the implementer agent the same.
 
 ## 1. Get the PR and guidelines
 

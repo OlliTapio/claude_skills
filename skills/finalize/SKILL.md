@@ -1,11 +1,13 @@
 ---
 name: finalize
-description: Create a PR, review it, fix issues, and auto-merge squash. Use when the user wants to ship changes end-to-end in one command — covers PR creation, self-review, fixes, and squash merge.
+description: Ship a change end to end by creating the PR, reviewing it, fixing findings, and squash-merging. Use only when the user asks to finalize or ship the work, because it merges without asking again.
 ---
 
 # Finalize
 
 Create PR → review → fix → squash merge.
+
+If a `gh pr` command fails with `GraphQL is not available` (cloud sessions), use the REST equivalents in `../pr/references/gh-rest.md` (relative to this skill's base directory).
 
 ## Step 1: Create PR
 

@@ -1,11 +1,11 @@
 ---
 name: plan
-description: Plan features, fixes, or chores with TDD approach. Use when starting any non-trivial work. Extends Claude's built-in planning with test-driven structure.
+description: Plan a feature, fix, or refactor as test-first (TDD) phases. Use when the user asks for a plan, or before starting non-trivial code changes.
 ---
 
 # Plan
 
-Use Claude's built-in `EnterPlanMode` to explore the codebase and design an approach — but structure the plan around TDD: tests define the spec before any implementation.
+Use Claude's built-in `EnterPlanMode` to explore the codebase and design an approach — but structure the plan around TDD: tests define the spec before any implementation. If `EnterPlanMode` is unavailable, explore without editing and present the plan for approval.
 
 ## TDD nuance
 

@@ -13,7 +13,6 @@ My personal Claude Code skills. For sharing between computers and colleagues.
 - **`plan`** — TDD-flavored planning
 - **`test-on-main`** — switch from worktree to main, merge, run tests
 - **`frontend-design`** — production-grade frontend output
-- **`codex-pr-review`** — `pr-review` retuned for Codex
 
 ## Hooks
 
@@ -27,7 +26,15 @@ My personal Claude Code skills. For sharing between computers and colleagues.
 
 ## Install
 
-Symlink a skill into your Claude Code skills directory:
+As a plugin, in Claude Code:
+
+```text
+/plugin install olli-skills --marketplace OlliTapio/claude_skills
+```
+
+For cloud sessions, add the marketplace `OlliTapio/claude_skills` to your account at [claude.ai/customize/plugins](https://claude.ai/customize/plugins) instead, then add the plugin.
+
+Or symlink a skill into your Claude Code skills directory:
 
 ```bash
 ln -s "$PWD/skills/pr" ~/.claude/skills/pr
