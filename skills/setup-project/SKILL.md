@@ -1,6 +1,6 @@
 ---
 name: setup-project
-description: Scaffold a new project end-to-end, or bring an existing one up to the same standard — pick an LLM-friendly language, lay out a layered architecture (controllers/services/repos/views), write a short CLAUDE.md, install .claude rules, and wire quality gates locally and in CI. Use when starting a new repo, bootstrapping a project, or standardizing an existing one's structure and guardrails.
+description: Scaffold a new project, or bring an existing one up to the same standard, with a layered architecture, a short CLAUDE.md, .claude rules, and quality gates locally and in CI. Use when starting or bootstrapping a repo, or standardizing an existing one's structure and guardrails.
 ---
 
 # setup-project
