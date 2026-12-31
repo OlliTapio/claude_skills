@@ -69,7 +69,7 @@ Plugin skills are namespaced (`/olli-skills:pr`). `plugin.json` has no `version`
 - **analytics-view** - Build analytics surfaces with single-source-of-truth metrics and cross-surface parity tests
 - **rule-authoring** - Write path-scoped or always-on .claude/rules/ files following Anthropic best practices
 - **quality-gates** - Set up a project with language-agnostic code-smell/quality gates via git pre-commit (fast) and pre-push (slow) hooks
-- **setup-project** - Scaffold a new project: LLM-friendly language, layered architecture (controllers/services/repos/views), .claude rules, quality gates
+- **setup-project** - Scaffold a new project or standardize an existing one: LLM-friendly language, layered architecture (controllers/services/repos/views), CLAUDE.md, .claude rules, quality gates locally and in CI
 
 ## Global hooks (`global-hooks/`)
 

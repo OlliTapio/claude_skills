@@ -6,7 +6,7 @@
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
-fail() { echo "pre-commit: $1 failed — commit blocked (use --no-verify to bypass)" >&2; exit 1; }
+fail() { echo "pre-commit: $1 failed — commit blocked; fix the reported problem and commit again" >&2; exit 1; }
 
 # Staged files, filtered per language block below.
 staged() { git diff --cached --name-only --diff-filter=ACM -- "$@"; }
