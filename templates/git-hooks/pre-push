@@ -5,7 +5,7 @@
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
-fail() { echo "pre-push: $1 failed — push blocked (use --no-verify to bypass)" >&2; exit 1; }
+fail() { echo "pre-push: $1 failed — push blocked; fix the reported problem and push again" >&2; exit 1; }
 
 # --- TypeScript / JavaScript ---
 if [ -f package.json ]; then
