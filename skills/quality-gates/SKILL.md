@@ -1,6 +1,6 @@
 ---
 name: quality-gates
-description: Set up a project with automated code-smell and quality gates — git pre-commit (fast) and pre-push (slow) hooks that run format, lint, complexity, duplication, dead-code, type, and test checks. Language-agnostic; detects the stack and wires the idiomatic tools. Use when asked to add quality gates, code-smell detection, linting/complexity checks, or git hooks to a repo.
+description: Add quality gates to a repo as fast pre-commit and slow pre-push git hooks covering format, lint, complexity, duplication, dead code, types, and tests. Use when asked to add git hooks, linting, complexity checks, or code-smell detection.
 ---
 
 # Quality gates

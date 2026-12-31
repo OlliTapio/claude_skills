@@ -1,6 +1,6 @@
 ---
 name: explain-diff
-description: Use when the user asks for a rich explanation of a code change, diff, branch, or PR. Produces a short figure-led HTML page — a five-bullet summary plus up to four numbered diagrams.
+description: Explain a code change, diff, branch, or PR as a short HTML page led by diagrams. Use when the user wants a change explained visually or in depth, not for a quick summary or a review.
 ---
 
 # Explain Diff
@@ -11,7 +11,7 @@ Figures carry the mechanism; prose carries the reasoning. Read the diff and surr
 
 ## Scope — the net change, never the commits
 
-Explain the PR's end state against its base: `gh pr diff <n>`, or `git diff $(git merge-base origin/<base> HEAD)` for a branch. MUST NOT explain commits one by one — a PR's commits are often iterations of the same thing, and later ones undo earlier ones. Code added then removed within the PR does not exist. Commit messages are a source of reasons only.
+Explain the PR's end state against its base: `gh pr diff <n>`, or `git diff $(git merge-base origin/<base> HEAD)` for a branch or where `gh pr` is unavailable. MUST NOT explain commits one by one — a PR's commits are often iterations of the same thing, and later ones undo earlier ones. Code added then removed within the PR does not exist. Commit messages are a source of reasons only.
 
 ## Document shape — exactly this, in this order
 

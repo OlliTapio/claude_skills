@@ -1,6 +1,6 @@
 ---
 name: rule-authoring
-description: Write a Claude Code rule (.claude/rules/*.md) — path-scoped or always-on instructions Claude loads into context. Use when creating or editing a rule, or turning a repeated correction into persistent guidance.
+description: Write a Claude Code rule (.claude/rules/*.md), path-scoped or always on. Use when creating or editing a rule, or turning a repeated correction into lasting guidance.
 ---
 
 # rule-authoring

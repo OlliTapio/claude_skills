@@ -1,6 +1,6 @@
 ---
 name: test-on-main
-description: Switch from a worktree to the main worktree with the in-progress branch, merge main, and run tests. Use when asked to "test on main worktree" or "switch to main worktree and test".
+description: Move the in-progress branch from a git worktree to the main worktree, merge the default branch, and run tests. For local machines, not cloud sessions. Use when asked to "test on main worktree" or "switch to main worktree and test".
 ---
 
 # Test on Main Worktree

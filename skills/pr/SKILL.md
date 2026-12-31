@@ -1,6 +1,6 @@
 ---
 name: pr
-description: Create a pull request with full quality checks. Use when asked to create a PR, submit changes for review, or prepare code for merging. Runs tests, linting, type checking, analyzes async/blocking code, identifies performance bottlenecks, commits with concise messages, creates PR with bullet summary, and holds reviewer requests until the user has reviewed.
+description: Create a pull request after merging the default branch, running the project's checks, and checking the diff against its rules. Use when asked to open a PR, submit changes for review, or prepare code for merging.
 ---
 
 # Pull Request Creation Skill
@@ -8,6 +8,8 @@ description: Create a pull request with full quality checks. Use when asked to c
 Create a pull request with comprehensive quality checks and analysis.
 
 ## Process
+
+If a `gh pr` command fails with `GraphQL is not available` (cloud sessions), use the REST equivalents in `references/gh-rest.md` in this skill's base directory.
 
 ### Step 1: Merge default branch into current branch
 

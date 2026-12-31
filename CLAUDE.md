@@ -44,18 +44,16 @@ The skills are symlinked from `~/.claude/skills/` to this repo, so changes take 
 
 ## Installing as a plugin (cloud sessions)
 
-This repo is also a plugin marketplace (`.claude-plugin/`), so cloud sessions can load the skills. Enable it in a project's `.claude/settings.json`:
+This repo is also a plugin marketplace (`.claude-plugin/`), so cloud sessions can load the skills. Enable it once for the whole claude.ai account, which covers every environment, repo, and project thread:
 
-```json
-{
-  "extraKnownMarketplaces": {
-    "olli-skills": { "source": { "source": "github", "repo": "OlliTapio/claude_skills" } }
-  },
-  "enabledPlugins": { "olli-skills@olli-skills": true }
-}
-```
+1. At https://claude.ai/customize/plugins choose **Add > Add marketplace** and enter `OlliTapio/claude_skills`.
+2. Add the `olli-skills` plugin. New sessions load it; running ones don't.
 
-Plugin skills are namespaced (`/olli-skills:pr`). `plugin.json` has no `version`, so installs track the latest commit. Skills that read repo files (`templates/`, `references/`) must use paths relative to the skill's base directory, never `~/.claude/skills/...` or a local checkout path. Validate with `claude plugin validate .`. Locally, keep using the symlinks rather than also enabling the plugin, or every skill shows up twice.
+Don't rely on `extraKnownMarketplaces` in a project's `.claude/settings.json`: cloud sessions ignore it (https://code.claude.com/docs/en/plugins/loading).
+
+Plugin skills are namespaced (`/olli-skills:pr`). `plugin.json` has no `version`, so installs track the latest commit. Skills that read repo files (`templates/`, `references/`) must use paths relative to the skill's base directory, never `~/.claude/skills/...` or a local checkout path. Validate with `claude plugin validate .`. Account plugins also sync to local terminals, so on a machine that uses the symlinks run `claude plugin disable olli-skills@synced`, or every skill shows up twice.
+
+Cloud sessions block `gh` commands that use GraphQL (`gh pr ...`). Skills that call them must point to `skills/pr/references/gh-rest.md`.
 
 ## Current Skills
 

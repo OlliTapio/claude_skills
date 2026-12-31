@@ -1,6 +1,6 @@
 ---
 name: analytics-view
-description: Build an analytics view (dashboard page, KPI tile, report) where the same number must agree across every surface. Use when adding charts, counters, tables, or aggregate metrics.
+description: Build charts, counters, tables, KPI tiles, or reports so the same metric agrees on every surface. Use when adding or changing aggregate metrics or dashboards in a codebase.
 ---
 
 # analytics-view
